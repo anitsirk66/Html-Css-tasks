@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "6 zadacha", "6 zadacha\6 zadacha.csproj", "{4A000E71-F5F3-457D-A2A1-66C332DC7CE7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{23B5A9BD-52D5-44AD-8B0F-2FD747A88A43}"
+	ProjectSection(SolutionItems) = preProject
+		rectangles.html = rectangles.html
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A000E71-F5F3-457D-A2A1-66C332DC7CE7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A000E71-F5F3-457D-A2A1-66C332DC7CE7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A000E71-F5F3-457D-A2A1-66C332DC7CE7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A000E71-F5F3-457D-A2A1-66C332DC7CE7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C99F6FE-2FE0-4E67-9E15-360417C4A5EE}
+	EndGlobalSection
+EndGlobal
