@@ -1,0 +1,21 @@
+﻿body
+{
+}
+.border1{
+    border: dotted blue;
+    
+    padding:30px;
+}
+.border2{
+    border: dotted red;
+    padding:30px;
+}
+.border3{
+    border: solid green;
+}
+p{
+    text-align: center ;
+}
+div{
+    border-radius:10px;
+}

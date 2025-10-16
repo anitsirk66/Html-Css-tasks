@@ -1,10 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Student17\\Documents\\Student17_12B\\html \u0026 css zdravka\\6 zadacha\\",
+  "WorkspaceRootPath": "C:\\Users\\Student17\\Documents\\Student17_12B\\html \u0026 css g-ja Dimitrova\\6 zadacha\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4A000E71-F5F3-457D-A2A1-66C332DC7CE7}|6 zadacha\\6 zadacha.csproj|c:\\users\\student17\\documents\\student17_12b\\html \u0026 css zdravka\\6 zadacha\\6 zadacha\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4A000E71-F5F3-457D-A2A1-66C332DC7CE7}|6 zadacha\\6 zadacha.csproj|solutionrelative:6 zadacha\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{23B5A9BD-52D5-44AD-8B0F-2FD747A88A43}|Solution Items{23B5A9BD-52D5-44AD-8B0F-2FD747A88A43}|C:\\Users\\Student17\\Documents\\Student17_12B\\html \u0026 css g-ja Dimitrova\\6 zadacha\\rectangleBorders.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{23B5A9BD-52D5-44AD-8B0F-2FD747A88A43}|Solution Items{23B5A9BD-52D5-44AD-8B0F-2FD747A88A43}|solutionrelative:rectangleBorders.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B5A9BD-52D5-44AD-8B0F-2FD747A88A43}|Solution Items{23B5A9BD-52D5-44AD-8B0F-2FD747A88A43}|C:\\Users\\Student17\\Documents\\Student17_12B\\html \u0026 css g-ja Dimitrova\\6 zadacha\\rectangles.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23B5A9BD-52D5-44AD-8B0F-2FD747A88A43}|Solution Items{23B5A9BD-52D5-44AD-8B0F-2FD747A88A43}|solutionrelative:rectangles.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,14 +35,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\html \u0026 css zdravka\\6 zadacha\\6 zadacha\\Program.cs",
-              "RelativeDocumentMoniker": "6 zadacha\\Program.cs",
-              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\html \u0026 css zdravka\\6 zadacha\\6 zadacha\\Program.cs",
-              "RelativeToolTip": "6 zadacha\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T11:54:42.947Z",
+              "Title": "rectangleBorders.css",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\html \u0026 css g-ja Dimitrova\\6 zadacha\\rectangleBorders.css",
+              "RelativeDocumentMoniker": "rectangleBorders.css",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\html \u0026 css g-ja Dimitrova\\6 zadacha\\rectangleBorders.css",
+              "RelativeToolTip": "rectangleBorders.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-16T05:20:08.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "rectangles.html",
+              "DocumentMoniker": "C:\\Users\\Student17\\Documents\\Student17_12B\\html \u0026 css g-ja Dimitrova\\6 zadacha\\rectangles.html",
+              "RelativeDocumentMoniker": "rectangles.html",
+              "ToolTip": "C:\\Users\\Student17\\Documents\\Student17_12B\\html \u0026 css g-ja Dimitrova\\6 zadacha\\rectangles.html",
+              "RelativeToolTip": "rectangles.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-15T11:55:13.293Z",
               "EditorCaption": ""
             }
           ]

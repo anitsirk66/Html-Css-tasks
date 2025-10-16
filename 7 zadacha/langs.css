@@ -1,0 +1,11 @@
+﻿body {
+    background:#EEE;
+    font-size: 24pt;
+}
+lang {
+    border:1px #AAA;
+    border-radius: 4px;
+    background:#CCC;
+    padding: 4px;
+}
+p{font-size: 20px;}

@@ -1,0 +1,21 @@
+﻿body {}
+
+.div1 {
+    border-color: red;
+    background-color: grey;
+}
+
+.div2 {
+    border-color:green;
+    background-color: grey;
+}
+
+.div3 {
+    border-color:blue;
+    background-color: grey;
+}
+
+div {
+    border-radius: 15px;
+    text-align: center;
+}
